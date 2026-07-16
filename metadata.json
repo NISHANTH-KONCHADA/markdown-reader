@@ -1,0 +1,6 @@
+{
+  "name": "Markdown Reader",
+  "description": "A native-feeling markdown and document reader with search, dynamic table of contents, reading time estimation, offline file persistence, and automatic theme adjustment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
